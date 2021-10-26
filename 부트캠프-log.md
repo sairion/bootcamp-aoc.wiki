@@ -1,14 +1,17 @@
-## 1일차
+- Belt와 Js.String2 등 많이 사용하게 됨.
+  - Belt.* API는 `open Belt` 로 간략하게 사용 가능
+  - `open` 구문은 스코프별로 사용 가능한데, 일반적으로 최상단 scope에서 사용하는 것은 지양되므로 주의 
 
-- ReScript의 List는 링크드 리스트와 유사하나
-  - C의 링크드 리스트에서의 head, tail은 메모리 주소를 가리키는 것이고, ReScript에서의 List는 head와 tail이 재귀적인 자료구조로서의 Linked List인 차이가 있음.
+- ReScript의 `List`는 링크드 리스트와 유사하나
+  - C의 링크드 리스트에서의 head, tail은 메모리 주소를 가리키는 것인 반면, ReScript에서의 List는 head와 tail이 재귀적인 자료구조로서의 Linked List인 차이가 있음.
 
 - Belt.Array와 Belt.List 의 차이:
   - Belt.Array는 임의접근을 해야 할 때 유리
   - Belt.List는 tail과 head를 이용한 표현과 순차적 접근에 유리
 
 - *Exn API 
-  - i.e.) `headExn`
+  - Exn stands for Exception
+  - i.e.) `tailExn` `headExn`
   - 코드가 런타임 에러가 발생하지 않는다는 것을 개발자가 보장할 수 있을 때 사용. optional을 주지 않아 코드는 간결해지지만, 런타임 에러가 날 수 있어 실무에서는 사용 지양
 
 - Record나 Tuple 활용해 함수를 좀 더 간결하게 표현 가능
@@ -17,3 +20,14 @@
 
 - for-loop을 사용하는 일은 거의 없고, map, keep, reduce 등을 이용
 (간결한 로직을 위해, *WithIndex API의 사용을 지양함)
+
+- 그 외 사용해본 함수와 기능:
+  - Js.log
+  - Belt.Array.reduce
+  - pipe (`->`)
+    - pipe의 개념 자체는 익숙했지만, currying, 인자 포지션이 바뀌는 등의 부분이 익숙하지 않아 어려운 동시에 신박하다고 느낌
+
+- 소감:
+  - 함수형 프로그래밍에 그래도 어느정도 노출되어왔고 어느정도 익숙하다고 생각했지만, 정작 함수형으로 생각해서 프로그래밍을 하는 경험이 많지 않다보니 시행착오가 많았습니다.
+  - 특히 춘구님이 JS로 먼저 짠 코드를 ReScript로 리팩터링하는 과정이 인상깊었는데, 함수형과 JS는 그래도 성격이 많이 달라서 뭔가 처음부터 다른 패러다임으로 접근해야한다는 강박이 있었던 것 같습니다.
+  - 일단 돌아가는 코드를 먼저 짜고, 리팩터링하는 연습을 계속할 예정입니다.

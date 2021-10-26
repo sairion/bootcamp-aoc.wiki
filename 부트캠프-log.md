@@ -1,4 +1,4 @@
-##1일차
+## 1일차
 
 - ReScript의 List는 링크드 리스트와 유사하나
   - C의 링크드 리스트에서의 head, tail은 메모리 주소를 가리키는 것이고, ReScript에서의 List는 head와 tail이 재귀적인 자료구조로서의 Linked List인 차이가 있음.

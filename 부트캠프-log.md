@@ -25,7 +25,7 @@
 
 - 그 외 사용해본 함수와 기능:
   - Js.log
-  - Belt.Array.reduce
+  - `Belt.Array.reduce*`, `Belt.Array.map*`
   - pipe (`->`)
     - pipe의 개념 자체는 익숙했지만, currying, 인자 포지션이 바뀌는 등의 부분이 익숙하지 않아 어려운 동시에 신박하다고 느낌
 

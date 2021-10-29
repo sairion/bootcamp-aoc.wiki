@@ -56,6 +56,8 @@
     - `Js.String2.substring`을 이용해서 string 자르기
     - part 2는 `Belt.List.getTailExn` `Belt.List.zip`을 활용해 쉽고 빠르게 구현
 
+- 팜모닝 코드베이스에 접근 가능하게 되어, 코드 읽기를 시작합니다 
+
 # 4일차
 - reduce를 단순히 iteration을 위한 도구보다는 https://en.wikipedia.org/wiki/Fold_(higher-order_function) 재귀적인 관점에서 바라보기.
   - List는 `(head, (head, (head, Nil)))` 또는 `1 : 2 : 3 : 4 : 5 : 6 : Nil` 처럼 볼 수 있다.

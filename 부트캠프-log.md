@@ -65,5 +65,6 @@
   - [pt 1](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day6.part1.res)
   - [pt 2](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day6.part2.res) 
   - `Set.String` 으로 duplicate 제거
+  - id 함수를 이용해 keep 함수에서 truthy한 값만 취하는 것이 가능
 
 - 계속 리팩터링을 진행하면서 map과 reduce를 어떻게 더 잘 사용하면 가독성을 더 높일 수 있을지 생각해보게 되었습니다.

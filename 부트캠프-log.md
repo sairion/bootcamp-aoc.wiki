@@ -38,15 +38,30 @@
 
 - 코드를 짜기 전에 타입 모델링을 하면 도움이 될 수 있을 것 같다
 - 데이터를 내가 원하는 형태로 정련하는 과정을 선언적으로 기술하고, 
-- 3일 문제 
-  - 함수를 좀 더 읽기 쉽게 named function으로 분리해서, pipe로 데이터가 변경 map/keep/reduce 등 하는 부분 읽기 쉽도록 리팩터링
-  - 곱을 구하는 문제에서 생각보다 작은 크기에서 32비트 숫자 최대치를 넘어 오버플로우가 일어났는데, 실무 코드에서도 경계해야 하는 상황처럼 보임
-- 5일 문제
-  - 파이썬처럼 짜기 시작하니 좀 더 쉬워진 느낌을 받았는데, 아무래도 메서드
-  - `Js.Float.fromString("0b" ++ binaryString)` 처럼 앞의 구분자로 진수를 지정해 변환 가능
-  - 정규표현식 치환 함수 `Js.String2.replaceByRe(%re(...), "")` 활용해 구분자를 변환
 
+- 문제 풀이는 코드에 주석으로 기술하였습니다.
+- 3일 문제 
+  - [pt 1](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day3.part1.res)
+  - [pt 2](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day3.part2.res) 
+  - 함수를 좀 더 읽기 쉽게 named function으로 분리해서, pipe로 데이터가 변경 map/keep/reduce 등 하는 부분 읽기 쉽도록 리팩터링, 이렇게 하니까 데이터가 변형되는 과정이 잘 읽혀서 나중에 코드를 다시 봐도 이해하기가 쉬웠습니다.
+  - 곱을 구하는 문제에서 생각보다 작은 크기에서 32비트 숫자 최대치를 넘어 오버플로우가 일어났는데, 실무 코드에서도 얼마든지 일어날 수 있는 일처럼 보임
+
+- 5일 문제 
+  - [pt 1](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day5.part1.res)
+  - [pt 2](https://github.com/green-labs/bootcamp-aoc/blob/c9be861641701048913ded5ec4f6fd3603a7af38/rescript/src/Week1/Year2020Day5.part2.res) 
+  - 파이썬처럼 짜기 시작하니 좀 더 쉬워진 느낌을 받았습니다.
+  - 언어/라이브러리 기능 활용
+    - `Js.Float.fromString("0b" ++ binaryString)` 처럼 앞의 구분자로 진수를 지정해 변환 가능
+    - 정규표현식 치환 함수 `Js.String2.replaceByRe(%re(...), "")` 활용해 구분자를 변환
+    - `Js.String2.substring`을 이용해서 string 자르기
+    - part 2는 `Belt.List.getTailExn` `Belt.List.zip`을 활용해 쉽고 빠르게 구현
 
 # 4일차
 - reduce를 단순히 iteration을 위한 도구보다는 https://en.wikipedia.org/wiki/Fold_(higher-order_function) 재귀적인 관점에서 바라보기.
-- 6일 
+  - List는 `(head, (head, (head, Nil)))` 또는 `1 : 2 : 3 : 4 : 5 : 6 : Nil` 처럼 볼 수 있다.
+
+- 문제 풀이는 코드에 주석으로 기술하였습니다.
+- 6일 문제
+  - `Set.String` 으로 duplicate 제거
+
+- 계속 리팩터링을 진행하면서 map과 reduce를 어떻게 더 잘 사용하면 가독성을 더 높일 수 있을지 생각해보게 되었습니다.

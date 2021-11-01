@@ -76,5 +76,6 @@
   - Record와 Optional을 사용해 리팩터링
   - keepMap, Option.map 사용
   - [parse, don't validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)를 참고
+    - 파싱은 언제든지 에러가 날 수 있는 환경이므로 Optional을 이런곳에서 활용
   - 지금까지 절차형 프로그래밍은 사람이 더 잘 읽게 하는 것보다는 기계가 더 일을 잘 수행하는 데에 초점이 맞춰져 있었는데, 
     사람에게 더 직관적으로 코드를 느끼게 하는 것이 함수형 프로그래밍이라고 생각

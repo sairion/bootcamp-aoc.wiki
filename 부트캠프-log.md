@@ -69,3 +69,12 @@
   - id 함수를 이용해 keep 함수에서 truthy한 값만 취하는 것이 가능
 
 - 계속 리팩터링을 진행하면서 map과 reduce를 어떻게 더 잘 사용하면 가독성을 더 높일 수 있을지 생각해보게 되었습니다.
+
+# 5일차
+- 2일 문제 피드백
+  - data 먼저 -> 로직 세분화 과정 연습 필요
+  - Record와 Optional을 사용해 리팩터링
+  - keepMap, Option.map 사용
+  - [parse, don't validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)를 참고
+  - 지금까지 절차형 프로그래밍은 사람이 더 잘 읽게 하는 것보다는 기계가 더 일을 잘 수행하는 데에 초점이 맞춰져 있었는데, 
+    사람에게 더 직관적으로 코드를 느끼게 하는 것이 함수형 프로그래밍이라고 생각

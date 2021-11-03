@@ -94,3 +94,10 @@
   - flatMap -> syntax 중첩 방지?
   - List.getAssoc -> tuple List로 Map 대체 가능.
   - object -> key를 "" 로 감싸면 Record에서 object가 됨
+
+# 7일차
+- 4일 pt 2 문제 리팩터링
+
+- validation보단 값이 parse가 가능한지 아닌지를 판단하는 방식으로 로직 짜기
+- variant와 tagged union 표현에 대해 좀 더 공부 필요
+  - 읽어볼 글: [Types as axioms, or: playing god with static types](https://mariusschulz.com/blog/tagged-union-types-in-typescript)

@@ -101,3 +101,12 @@
 - validation보단 값이 parse가 가능한지 아닌지를 판단하는 방식으로 로직 짜기
 - variant와 tagged union 표현에 대해 좀 더 공부 필요
   - 읽어볼 글: [Types as axioms, or: playing god with static types](https://mariusschulz.com/blog/tagged-union-types-in-typescript)
+
+# 8일차
+- 4일 pt 2 문제 리팩터링
+
+- heterogenous한 js-like object 구현을 하기위해 헤맴
+
+# 9일차
+
+- [Data-first and data-last: a comparison](https://www.javierchavarri.com/data-first-and-data-last-a-comparison/)

@@ -104,10 +104,20 @@
 
 # 8일차
 - 4일 pt 2 문제 리팩터링
-
-- heterogenous한 js-like object 구현을 하기위해 헤맴
+- heterogenous한 js-like object 구현을 하기위해 헤맴:
+  - record는 { ...previousRecord, field: ... } 와 같이 업데이트는 가능하나, verbose 해짐
+  - Js.dict
+  - programmatic 하게 찍어내는 거로는 tuple list가 현재로서는 최선인듯
 
 # 9일차
 
 - [Data-first and data-last: a comparison](https://www.javierchavarri.com/data-first-and-data-last-a-comparison/)
 - [iots](https://github.com/gcanti/io-ts)
+
+# 10일차
+
+- 
+
+# 11.10 
+
+- 

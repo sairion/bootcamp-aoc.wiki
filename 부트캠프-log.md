@@ -115,8 +115,7 @@
 - 7일차 문제
   - 일종의 tree/graph 순회 문제 
   - tree/graph를 어떻게 표현할 것인가? -> 일단은 js object와 같이 tuple list를 사용해 표현
-  - inverted tree로 
-  -
+  - inverted tree + Set을 이용해서 방문하는 유일 경로들을 기록
 - [Data-first and data-last: a comparison](https://www.javierchavarri.com/data-first-and-data-last-a-comparison/)
 - [iots](https://github.com/gcanti/io-ts)
 
@@ -137,6 +136,6 @@
       -  부수효과(IO effect)의 맥락과 계산의 실행을 구분해서 생각하기 위한 것
     - Lift 함수
 - 7일차 문제 pt 2
-  - reduce를 너무 많이 활용하는 경우가 발생하기 마련인데 다른 방법을 찾아보는 것이 좋음
+  - reduce를 너무 많이 활용하는 경우가 발생하기 마련, 다른 방법을 탐색해보는 것이 좋을듯
 - 8일차 문제
   - redux의 action/reducer 처럼 접근해보면 좋을 듯

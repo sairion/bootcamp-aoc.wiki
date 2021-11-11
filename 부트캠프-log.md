@@ -132,6 +132,12 @@
     - `then       map::(A => B) => (Promise<A> => Promise<B>)`
     - `then       flatMap::(A => Promise<B>) => (Promise<A> => Promise<B>)`
     - `bind::Promise<A> ~> (A => Promise<B>) => Promise<B>`
-- 7일차 문제 pt.2
-  - 
+    - functor
+      - '컨테이너' 라고 칭하지만 , 꼭 값을 내포하고 있는 것이 아니므로 '컨텍스트'라고 보는 것이 좋을듯
+      -  부수효과(IO effect)의 맥락과 계산의 실행을 구분해서 생각하기 위한 것
+    - Lift 함수
+- 7일차 문제 pt 2
+  - reduce를 너무 많이 활용하는 경우가 발생하기 마련인데 다른 방법을 찾아보는 것이 좋음
+- 8일차 문제
+  - redux의 action/reducer 처럼 접근해보면 좋을 듯
 

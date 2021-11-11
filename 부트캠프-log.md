@@ -139,3 +139,10 @@
   - reduce를 너무 많이 활용하는 경우가 발생하기 마련, 다른 방법을 탐색해보는 것이 좋을듯
 - 8일차 문제
   - redux의 action/reducer 처럼 접근해보면 좋을 듯
+
+# 11일차
+- 데이터를 변경하는 과정을 최대한 쪼개기
+  - Array.keepMap도 꼭 필요할 때가 아니라면 Array.keep과 Array.map으로 분리해서
+- 모듈 사용하기
+- list의 destruct를 이용한 활용에 대해 고민해보기
+

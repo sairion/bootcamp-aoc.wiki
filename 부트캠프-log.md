@@ -115,13 +115,23 @@
 - 7일차 문제
   - 일종의 tree/graph 순회 문제 
   - tree/graph를 어떻게 표현할 것인가? -> 일단은 js object와 같이 tuple list를 사용해 표현
+  - inverted tree로 
+  -
 - [Data-first and data-last: a comparison](https://www.javierchavarri.com/data-first-and-data-last-a-comparison/)
 - [iots](https://github.com/gcanti/io-ts)
 
 # 10일차
 
-- 
+- 어떻게 해야 문제를 단순하게 만들 수 있을지 고민 
+  - 미분 적분 등을 활용햇허 복잡하게 문제를 푸는 방법도 있지만, 문제를 단순화시켜 간단하게 풀 수도 있다
+- `map` 함수
+  - `(A => B) => (F<A> => F<B>)`
+  - i.e. ) `(A => B) => (Array<A> => Array<B>)`, `(A => B) => (List<A> => List<B>)`, `(A => B) => (Option<A> => Option<B>)`
+  - Promise는 모나드인가?
+    - 모나드이긴 하나 `then`이 `flatMap`과 `map`이 오버라이드를 통해 합성되어있는 구조
+    - `then       map::(A => B) => (Promise<A> => Promise<B>)`
+    - `then       flatMap::(A => Promise<B>) => (Promise<A> => Promise<B>)`
+    - `bind::Promise<A> ~> (A => Promise<B>) => Promise<B>`
+- 7일차 문제 pt.2
+  - 
 
-# 11.10 
-
-- 
